@@ -1,29 +1,30 @@
+{% extends "layout.html" %} {% block pageTitle %} Content design prototype {%
+endblock %} {% block content %}
 
-{% extends "layout.html" %}
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+    <h1 class="govuk-heading-xl">Content design</h1>
 
-{% block pageTitle %}
-  Content design prototype
-{% endblock %}
+    <h2 class="govuk-heading-l">Style guides</h2>
 
-{% block content %}
+    <ul class="govuk-list govuk-list--bullet">
+      <li>
+        <a
+          href="/content-pattern-library/CH-A-Z-style-guide.html"
+          class="govuk-link govuk-link--no-visited-state"
+          >Companies House style guide</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://www.gov.uk/guidance/style-guide/a-to-z"
+          class="govuk-link govuk-link--no-visited-state"
+          >GDS style guide</a
+        >
+      </li>
+    </ul>
 
-  <div class="govuk-grid-row">
-    <div class="govuk-grid-column-two-thirds">
-      <h1 class="govuk-heading-xl">
-        Content design</h1>
-
-        <h2 class="govuk-heading-l">Style guides</h2>
-
-        <ul class="govuk-list govuk-list--bullet">
-          <li>
-            <a href="/content-pattern-library/CH-A-Z-style-guide.html"class="govuk-link govuk-link--no-visited-state">Companies House style guide</a>
-          </li>
-          <li>
-            <a href="https://www.gov.uk/guidance/style-guide/a-to-z"class="govuk-link govuk-link--no-visited-state">GDS style guide</a>
-          </li>
-          </ul>
-
-<!--
+    <!--
           <h2 class="govuk-heading-l">IDV content guide</h2>
 
 
@@ -39,55 +40,89 @@
             </li>
             </ul>-->
 
-
-
-        <h2 class="govuk-heading-l">Content pattern library</h2>
-                <h3 class="govuk-heading-m">Pages</h3>
-        <ul class="govuk-list govuk-list--bullet">
-        <!--<li>
+    <h2 class="govuk-heading-l">Content pattern library</h2>
+    <h3 class="govuk-heading-m">Pages</h3>
+    <ul class="govuk-list govuk-list--bullet">
+      <!--<li>
             <a href="/content-pattern-library/sign-in"class="govuk-link govuk-link--no-visited-state">Sign in</a>   
           </li>-->
 
-          <li>
-            <a href="/content-pattern-library/company-number" class="govuk-link govuk-link--no-visited-state">Company number</a><div id="passport-issued-hint" class="govuk-hint">
-   Last updated: 23 Feb 2026
-    </div> 
-          </li>
-          <li>
-            <a href="/content-pattern-library/confirm-company" class="govuk-link govuk-link--no-visited-state">Confirm company</a><div id="passport-issued-hint" class="govuk-hint">
-   Last updated: 25 Feb 2026
-    </div> 
-          </li>
-          <li>
-            <a href="/content-pattern-library/authentication-code" class="govuk-link govuk-link--no-visited-state">Authentication code</a><div id="passport-issued-hint" class="govuk-hint">
-   Last updated: 25 Feb 2026
-    </div> 
-          </li>
+      <li>
+        <a
+          href="/content-pattern-library/company-number"
+          class="govuk-link govuk-link--no-visited-state"
+          >Company number</a
+        >
+        <div id="passport-issued-hint" class="govuk-hint">
+          Last updated: 23 Feb 2026
+        </div>
+      </li>
+      <li>
+        <a
+          href="/content-pattern-library/confirm-company"
+          class="govuk-link govuk-link--no-visited-state"
+          >Confirm company</a
+        >
+        <div id="passport-issued-hint" class="govuk-hint">
+          Last updated: 25 Feb 2026
+        </div>
+      </li>
+      <li>
+        <a
+          href="/content-pattern-library/authentication-code"
+          class="govuk-link govuk-link--no-visited-state"
+          >Authentication code</a
+        >
+        <div id="passport-issued-hint" class="govuk-hint">
+          Last updated: 25 Feb 2026
+        </div>
+      </li>
     </ul>
 
-          <h3 class="govuk-heading-m">Errors</h3>
-  <ul class="govuk-list govuk-list--bullet">
+    <h3 class="govuk-heading-m">Errors</h3>
+    <ul class="govuk-list govuk-list--bullet">
+      <li>
+        <a
+          href="/content-pattern-library/error-messages/error-messages-contents"
+          class="govuk-link govuk-link--no-visited-state"
+          >Error messages</a
+        >
+      </li>
+      <li>
+        <a
+          href="/content-pattern-library/error-pages/error-pages-contents"
+          class="govuk-link govuk-link--no-visited-state"
+          >Error pages</a
+        >
+      </li>
+    </ul>
 
-          <li>
-            <a href="/content-pattern-library/error-messages/error-messages-contents" class="govuk-link govuk-link--no-visited-state">Error messages</a>
-          </li>
-          <li>
-            <a href="/content-pattern-library/error-pages/error-pages-contents" class="govuk-link govuk-link--no-visited-state">Error pages</a>
-          </li>
-        </ul>
+    <h3 class="govuk-heading-m">Miscellaneous</h3>
+    <ul class="govuk-list govuk-list--bullet">
+      <li>
+        <a
+          href="content-pattern-library/miscellaneous/cookies-banner"
+          class="govuk-link govuk-link--no-visited-state"
+          >Cookies banner</a
+        >
+      </li>
+      <li>
+        <a
+          href="content-pattern-library/miscellaneous/time-out/time-out-contents"
+          class="govuk-link govuk-link--no-visited-state"
+          >Time out</a
+        >
+      </li>
+      <li>
+        <a
+          href="content-pattern-library/miscellaneous/data-usage-info"
+          class="govuk-link govuk-link--no-visited-state"
+          >Data usage information</a
+        >
+      </li>
+    </ul>
 
-              <h3 class="govuk-heading-m">Miscellaneous</h3>
-      <ul class="govuk-list govuk-list--bullet">
-
-              <li>
-                <a href="content-pattern-library/miscellaneous/cookies-banner" class="govuk-link govuk-link--no-visited-state">Cookies banner</a>
-              </li>
-              <li>
-                <a href="content-pattern-library/miscellaneous/time-out/time-out-contents" class="govuk-link govuk-link--no-visited-state">Time out</a>
-              </li>
-</ul>
-
-<!--
+    <!--
               <h3 class="govuk-heading-m">Backlog</h3>
       <ul class="govuk-list govuk-list--bullet">
           <li>
@@ -95,7 +130,7 @@
           </li>
         </ul>-->
 
-        <!--
+    <!--
         <h2 class="govuk-heading-l">Personal practise</h2>
         <ul class="govuk-list govuk-list--bullet">
           <li>
@@ -115,7 +150,7 @@
           </li>
         </ul>-->
 
-<!--
+    <!--
       <h3 class="govuk-heading-l">Examples and documentation</h3>
 
       <ul class="govuk-list govuk-list--bullet">
@@ -126,10 +161,7 @@
           <a href="https://design-system.service.gov.uk"class="govuk-link govuk-link--no-visited-state">GOV.UK Design System</a>
         </li>
       </ul>-->
-
-    </div>
-
-    
   </div>
+</div>
 
 {% endblock %}
